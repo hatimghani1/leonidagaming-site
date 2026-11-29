@@ -1,7 +1,7 @@
 /* Leonida Guides GTA 6 checklist data. Routines: append verified items only; never change existing ids (they key saved progress). */
 window.LG_CHECKLIST = {
  "version": 1,
- "updated": "2026-11-24",
+ "updated": "2026-11-29",
  "sources": [
   {
    "id": "gr-missions",
@@ -77,6 +77,26 @@ window.LG_CHECKLIST = {
    "id": "ppx-kirk",
    "name": "PowerPyx: GTA 6 Help Kirk Find Mr. Mangrove walkthrough",
    "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
+  },
+  {
+   "id": "ppx-cards",
+   "name": "PowerPyx: GTA 6 all collectible card sets locations",
+   "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  },
+  {
+   "id": "ps-wrestling-cards",
+   "name": "Push Square: All Backyard Wrestling card locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations"
+  },
+  {
+   "id": "ps-delights-cards",
+   "name": "Push Square: Delights Dancers card locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations"
+  },
+  {
+   "id": "ps-narcos-cards",
+   "name": "Push Square: Vice City Narcos card locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-vice-city-narcos-card-locations"
   }
  ],
  "categories": [
@@ -1335,9 +1355,110 @@ window.LG_CHECKLIST = {
    "group": "Collectibles",
    "title": "Collectible locations (cards, magazines, meditation spots, Kenton dives)",
    "status": "in-progress",
-   "sources": [],
-   "note": "List in progress, updated daily. Individual locations are still being verified across outlets after launch, so we only add a spot once two reliable guides agree. Track the totals in the 100% requirements above for now.",
-   "items": []
+   "sources": [
+    "ppx-cards",
+    "ps-wrestling-cards",
+    "ps-delights-cards",
+    "ps-narcos-cards"
+   ],
+   "note": "List in progress, updated daily. Collectible cards: the 3 missable Starlet Motel cards (PowerPyx, Push Square, VICE), all 12 Backyard Wrestling cards (Push Square full list; PowerPyx confirms #11) and the Delights Dancers cards placed so far. Magazines, meditation spots and Kenton dives are added once two reliable guides agree. Full card guide: leonidagaming.com/articles/gta-6-collectible-cards.html",
+   "items": [
+    {
+     "id": "card-missable-victor-maravilla",
+     "label": "Card (missable): Victor Maravilla, Los Santos Corkers",
+     "note": "Starlet Motel kitchen fridge, Port Gellhorn · before Chapter 2 ends (Checking Out)"
+    },
+    {
+     "id": "card-missable-vicki",
+     "label": "Card (missable): Vicki, Delights Dancers #1",
+     "note": "Starlet Motel reception, door opposite the counter, toilet floor · before Chapter 2 ends"
+    },
+    {
+     "id": "card-missable-bryson-powers",
+     "label": "Card (missable): Bryson Powers, Vice City Narcos #1",
+     "note": "Starlet Motel laundry room, on a laundry unit at the back wall · before Chapter 2 ends"
+    },
+    {
+     "id": "card-bw-01-chico-bonez",
+     "label": "Backyard Wrestling #1: Chico Bonez",
+     "note": "Hamlet: bleachers by the wrestling ring behind the green-and-white house east of Boone Speedway"
+    },
+    {
+     "id": "card-bw-02-judas-sterling",
+     "label": "Backyard Wrestling #2: Judas Sterling",
+     "note": "Gloriana Key: Aqua Stadium roof, via the platform above the bleachers and a ladder"
+    },
+    {
+     "id": "card-bw-03-axel-hughes",
+     "label": "Backyard Wrestling #3: Axel Hughes",
+     "note": "Western Ambrosia trailer park SE of Biff's Gun Supply, black sofa outside a green-and-white trailer"
+    },
+    {
+     "id": "card-bw-04-cherry-o-glade",
+     "label": "Backyard Wrestling #4: Cherry O' Glade",
+     "note": "North Mariana County: floor of the abandoned yellow train car by Seabell Ave"
+    },
+    {
+     "id": "card-bw-05-katie-k",
+     "label": "Backyard Wrestling #5: Katie K",
+     "note": "Rockridge: Harper Simmons Legal Services roof (lift up, door opposite the stairs), on the wall"
+    },
+    {
+     "id": "card-bw-06-chrissy-deangelo",
+     "label": "Backyard Wrestling #6: Chrissy DeAngelo",
+     "note": "Mount Kalaga National Park: Boulder Cabin porch by the front door"
+    },
+    {
+     "id": "card-bw-07-luke-x",
+     "label": "Backyard Wrestling #7: Luke X",
+     "note": "South-west Lummox County: trailer bedroom, bedside cabinet"
+    },
+    {
+     "id": "card-bw-08-shovel",
+     "label": "Backyard Wrestling #8: Shovel",
+     "note": "Wild Hog Point: isolated trailer on the west side, table between two armchairs"
+    },
+    {
+     "id": "card-bw-09-blood-smith",
+     "label": "Backyard Wrestling #9: Blood Smith",
+     "note": "Manifest Canyon east of Rodgers Ranch: treehouse with the red tarp"
+    },
+    {
+     "id": "card-bw-10-l-heavy",
+     "label": "Backyard Wrestling #10: L.Heavy",
+     "note": "Northern Watson Bay: waterside crane walkway ledge"
+    },
+    {
+     "id": "card-bw-11-jd-wild",
+     "label": "Backyard Wrestling #11: J.D. Wild",
+     "note": "Grassrivers off Aminita Rd: in the decapitated gator's mouth (alt: yellow box north of the Grayson Pay 'n' Spray)"
+    },
+    {
+     "id": "card-bw-12-danny-mclean",
+     "label": "Backyard Wrestling #12: Danny McLean",
+     "note": "Watson Bay: under the punching bag in a backyard gym"
+    },
+    {
+     "id": "card-dd-03-harley",
+     "label": "Delights Dancers #3: Harley",
+     "note": "Delights club, Port Gellhorn: east booth seat under the Thirst Trap Thursdays poster"
+    },
+    {
+     "id": "card-dd-04-thelma",
+     "label": "Delights Dancers #4: Thelma",
+     "note": "Key Lento: top of the tower NE of Donnie's trailer, control room table"
+    },
+    {
+     "id": "card-dd-08-tracy",
+     "label": "Delights Dancers #8: Tracy",
+     "note": "Vice-Dale Water Dept, Salton: east building roof door, by a folding chair (Power Play mission goes here)"
+    },
+    {
+     "id": "card-dd-15-officer-xxx",
+     "label": "Delights Dancers #15: Officer XXX",
+     "note": "Delights, Port Gellhorn: toilet sink by the bar · only after the club reopens in Chapter 3"
+    }
+   ]
   }
  ]
 };
