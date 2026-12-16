@@ -1,7 +1,7 @@
 /* Leonida Guides GTA 6 checklist data. Routines: append verified items only; never change existing ids (they key saved progress). */
 window.LG_CHECKLIST = {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-16",
  "sources": [
   {
    "id": "gr-missions",
@@ -97,6 +97,16 @@ window.LG_CHECKLIST = {
    "id": "ps-narcos-cards",
    "name": "Push Square: Vice City Narcos card locations",
    "url": "https://www.pushsquare.com/guides/gta-6-vice-city-narcos-card-locations"
+  },
+  {
+   "id": "ppx-payday",
+   "name": "PowerPyx: GTA 6 All Payday Loans Jobs Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+  },
+  {
+   "id": "gtabase-payday",
+   "name": "GTABase: All 7 Payday Loan locations (interactive map)",
+   "url": "https://www.gtabase.com/gta-6/map/?feature=payday-loan"
   }
  ],
  "categories": [
@@ -1318,6 +1328,54 @@ window.LG_CHECKLIST = {
      "id": "bank-shorefront-ocean-beach-vault",
      "label": "#22 Shorefront, Ocean Beach (vault)",
      "note": "Large bank · vault + cash drawer + safe"
+    }
+   ]
+  },
+  {
+   "id": "payday-loans",
+   "group": "Robberies",
+   "title": "Payday Loans: all 7 stores",
+   "status": "verified",
+   "sources": [
+    "ppx-payday",
+    "gtabase-payday"
+   ],
+   "note": "Unlock with the Chapter 3 mission Credit Check (Dye-Pack Jammer). Rob the counter and the back-room safe for a store to count; all 7 are on the 100% checklist. Numbers follow PowerPyx’s map; full guide: leonidagaming.com/articles/gta-6-payday-loans-locations.html",
+   "items": [
+    {
+     "id": "payday-quick-buck-hamlet",
+     "label": "#1 Quick Buck, Hamlet",
+     "note": "Vice-Dale County · Medium security · $5,000–$15,000"
+    },
+    {
+     "id": "payday-payline-loans-247",
+     "label": "#2 Payline Loans 247, Hamlet",
+     "note": "Vice-Dale County · Medium security · $5,000–$15,000"
+    },
+    {
+     "id": "payday-southside",
+     "label": "#3 Payday Loans Store, Southside",
+     "note": "Vice City · Medium security · $5,000–$15,000"
+    },
+    {
+     "id": "payday-little-cuba",
+     "label": "#4 Payday Loans Store, Little Cuba",
+     "note": "Vice City · High security · $15,000–$25,000 · Bad Luck, I Guess trophy store"
+    },
+    {
+     "id": "payday-rockridge",
+     "label": "#5 Payday Loans Store, Rockridge",
+     "note": "Vice City · Medium security · $5,000–$15,000"
+    },
+    {
+     "id": "payday-quick-buck-la-perle",
+     "label": "#6 Quick Buck, La Perle",
+     "note": "Vice City · Medium security · $5,000–$15,000"
+    },
+    {
+     "id": "payday-cash-flow-port-gellhorn",
+     "label": "#7 Cash Flow, Port Gellhorn",
+     "note": "Kelly County · Medium security · $2,000–$10,000"
     }
    ]
   },
