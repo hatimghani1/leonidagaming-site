@@ -117,6 +117,16 @@ window.LG_CHECKLIST = {
    "id": "ign-pool",
    "name": "IGN: How to Play Pool and all Pool Locations",
    "url": "https://www.ign.com/wikis/gta-6/Pool_Locations_and_Opponents"
+  },
+  {
+   "id": "gtaguide-arcade",
+   "name": "gta.guide: Where to find all arcade games in GTA 6",
+   "url": "https://gta.guide/gta-6/guides/arcade-game-locations"
+  },
+  {
+   "id": "gta6ops-arcade",
+   "name": "GTA6Ops: GTA 6 arcade and video game locations for Stick Fiddler",
+   "url": "https://gta6ops.com/collectibles/arcade-games/"
   }
  ],
  "categories": [
@@ -1434,6 +1444,39 @@ window.LG_CHECKLIST = {
      "id": "pool-kowaachobee-buckskin-swamp",
      "label": "Kowaachobee Cafe & Bar, Buckskin Swamp",
      "note": "Just off the highway through Buckskin Swamp · west side near the bar"
+    }
+   ]
+  },
+  {
+   "id": "video-games",
+   "group": "Activities",
+   "title": "Video games: all 4 (launch each once for 100%)",
+   "status": "verified",
+   "sources": [
+    "gtaguide-arcade",
+    "gta6ops-arcade"
+   ],
+   "note": "Three games are on the JoySystem under Jason’s TV in Key Lento (unlocked in Feng Shui, unavailable for part of Chapter 2); Bang For Your Buck is on arcade cabinets only. Starting a game counts; beat every level of any one for Stick Fiddler. Full guide: leonidagaming.com/articles/gta-6-arcade-games.html",
+   "items": [
+    {
+     "id": "vg-tenebrae-lux",
+     "label": "Tenebrae Lux",
+     "note": "JoySystem, Jason’s house (Key Lento) · first-person puzzle game"
+    },
+    {
+     "id": "vg-street-trash-iii",
+     "label": "Street Trash III: Dezombifier",
+     "note": "JoySystem or a Street Trash cabinet (e.g. Ramon’s Groceries, Hamlet) · zombie shooter"
+    },
+    {
+     "id": "vg-time-jackers-rewind",
+     "label": "Time Jackers: Rewind",
+     "note": "JoySystem · no mission launches it, start it yourself"
+    },
+    {
+     "id": "vg-bang-for-your-buck",
+     "label": "Bang! For Your Buck",
+     "note": "Arcade cabinet only · outside Bargain World or in Game Horde (Port Gellhorn), The Rusty Anchor (Key Lento)"
     }
    ]
   },
