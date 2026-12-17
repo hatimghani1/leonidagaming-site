@@ -1,7 +1,7 @@
 /* Leonida Guides GTA 6 checklist data. Routines: append verified items only; never change existing ids (they key saved progress). */
 window.LG_CHECKLIST = {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources": [
   {
    "id": "gr-missions",
@@ -107,6 +107,16 @@ window.LG_CHECKLIST = {
    "id": "gtabase-payday",
    "name": "GTABase: All 7 Payday Loan locations (interactive map)",
    "url": "https://www.gtabase.com/gta-6/map/?feature=payday-loan"
+  },
+  {
+   "id": "ppx-pool",
+   "name": "PowerPyx: GTA 6 All Pool Opponent Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/"
+  },
+  {
+   "id": "ign-pool",
+   "name": "IGN: How to Play Pool and all Pool Locations",
+   "url": "https://www.ign.com/wikis/gta-6/Pool_Locations_and_Opponents"
   }
  ],
  "categories": [
@@ -1376,6 +1386,54 @@ window.LG_CHECKLIST = {
      "id": "payday-cash-flow-port-gellhorn",
      "label": "#7 Cash Flow, Port Gellhorn",
      "note": "Kelly County · Medium security · $2,000–$10,000"
+    }
+   ]
+  },
+  {
+   "id": "pool-opponents",
+   "group": "Activities",
+   "title": "Pool opponents: all 7 (beat 5 for 100%)",
+   "status": "verified",
+   "sources": [
+    "ppx-pool",
+    "ign-pool"
+   ],
+   "note": "Look at the people around the table (LT/L2): the one named “Opponent” plays you for a $10 stake (Eurogamer). Beat 5 different opponents for 100%; beating all 7 unlocks a tattoo at any Tattoo Parlor (IGN). Full guide: leonidagaming.com/articles/gta-6-pool.html",
+   "items": [
+    {
+     "id": "pool-rusty-anchor-key-lento",
+     "label": "The Rusty Anchor, Key Lento",
+     "note": "Mariana County · table in the corner near the entrance · opponent not always there (reload or come back later)"
+    },
+    {
+     "id": "pool-skeeters-hamlet",
+     "label": "Skeeter’s, Hamlet",
+     "note": "South edge of Hamlet · table on the south side / back patio"
+    },
+    {
+     "id": "pool-zoticos-balsero",
+     "label": "Zotico’s, Balsero (Vice City)",
+     "note": "West edge of Balsero · table on the east side of the bar"
+    },
+    {
+     "id": "pool-thirsty-wolf-belville",
+     "label": "The Thirsty Wolf, Belville",
+     "note": "Leonard County · northwest edge of Belville · side room on the north side"
+    },
+    {
+     "id": "pool-jacobs-tavern-milport",
+     "label": "Jacob’s Tavern, Milport",
+     "note": "Lummox County · east Milport beside the Pay ’n’ Spray · north side near the side entrance"
+    },
+    {
+     "id": "pool-delights-port-gellhorn",
+     "label": "Delights Cabaret, Port Gellhorn",
+     "note": "Kelly County · main bar, centre of the club · if missed by the end of Chapter 2 it reopens later"
+    },
+    {
+     "id": "pool-kowaachobee-buckskin-swamp",
+     "label": "Kowaachobee Cafe & Bar, Buckskin Swamp",
+     "note": "Just off the highway through Buckskin Swamp · west side near the bar"
     }
    ]
   },
