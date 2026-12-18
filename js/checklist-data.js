@@ -1,7 +1,7 @@
 /* Leonida Guides GTA 6 checklist data. Routines: append verified items only; never change existing ids (they key saved progress). */
 window.LG_CHECKLIST = {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": [
   {
    "id": "gr-missions",
@@ -127,6 +127,16 @@ window.LG_CHECKLIST = {
    "id": "gta6ops-arcade",
    "name": "GTA6Ops: GTA 6 arcade and video game locations for Stick Fiddler",
    "url": "https://gta6ops.com/collectibles/arcade-games/"
+  },
+  {
+   "id": "powerpyx-meditation",
+   "name": "PowerPyx — GTA 6 All Meditation Spot Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+  },
+  {
+   "id": "polygon-meditation",
+   "name": "Polygon — All meditation spot locations in GTA 6",
+   "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/"
   }
  ],
  "categories": [
@@ -1477,6 +1487,69 @@ window.LG_CHECKLIST = {
      "id": "vg-bang-for-your-buck",
      "label": "Bang! For Your Buck",
      "note": "Arcade cabinet only · outside Bargain World or in Game Horde (Port Gellhorn), The Rusty Anchor (Key Lento)"
+    }
+   ]
+  },
+  {
+   "id": "meditation-spots",
+   "group": "Activities",
+   "title": "Meditation spots: all 10 locations (15 of 18 sessions for 100%)",
+   "status": "verified",
+   "sources": [
+    "powerpyx-meditation",
+    "polygon-meditation"
+   ],
+   "note": "10 physical spots equal 18 sessions: 1 tutorial (Jason’s house balcony in Ch. 1, or automatic Gellhorn fallback in Ch. 2), 8 open-world spots done once as Jason and once as Lucia (16), and Ascent Mountain together on Mount Kalaga (1). Any 15 of 18 count for 100%; all 18 unlock Positive Mental Attitude. Full guide: leonidagaming.com/articles/gta-6-meditation-spots.html",
+   "items": [
+    {
+     "id": "med-01-learn-to-meditate",
+     "label": "Learn to Meditate (Jason’s House Deck / Gellhorn fallback)",
+     "note": "Key Lento balcony after Down to Earth (Ch. 1) · auto fallback in northern Gellhorn (Kelly County) in Ch. 2 if missed · 1 session"
+    },
+    {
+     "id": "med-02-smooth-sand",
+     "label": "Smooth Sand Meditation (Jason + Lucia)",
+     "note": "Mariana County · northernmost sandbar off Belpoint / Capri’s west coast · 2 sessions"
+    },
+    {
+     "id": "med-03-swamp",
+     "label": "Swamp Meditation (Jason + Lucia)",
+     "note": "Kelly County · end of wooden dock by the lookout tower in Buckskin Swamp (SE of Port Gellhorn) · 2 sessions"
+    },
+    {
+     "id": "med-04-worn-stone",
+     "label": "Worn Stone Meditation (Jason + Lucia)",
+     "note": "Kelly County · Emerald River bank at Camp Moonflower / Emerald Springs · 2 sessions"
+    },
+    {
+     "id": "med-05-red-rocks",
+     "label": "Red Rocks Meditation (Jason + Lucia)",
+     "note": "Kelly County · Manifest Canyon, near where the railway crosses the highway · 2 sessions"
+    },
+    {
+     "id": "med-06-water-wheel",
+     "label": "Water Wheel Meditation (Jason + Lucia)",
+     "note": "Lummox County · south Moreau, across from the old water wheel at the ruined Lawton Co. Paper Mill · 2 sessions"
+    },
+    {
+     "id": "med-07-jutting-cliff",
+     "label": "Jutting Cliff Meditation (Jason + Lucia)",
+     "note": "Lummox County · Mount Kalaga National Park, rocky ledge below the observation tower overlooking the mine · 2 sessions"
+    },
+    {
+     "id": "med-08-waterfall",
+     "label": "Waterfall Meditation (Jason + Lucia)",
+     "note": "Lummox County · Mount Kalaga National Park, northwest of Tallaloko overlooking the river waterfall · 2 sessions"
+    },
+    {
+     "id": "med-09-seaside",
+     "label": "Seaside Meditation (Jason + Lucia)",
+     "note": "Leonard County · rocky outcrop at the north end of the beach east of Waning Sands · 2 sessions"
+    },
+    {
+     "id": "med-10-ascent-mountain",
+     "label": "Ascent Mountain (Jason & Lucia together)",
+     "note": "Lummox County · stone circle on Mount Kalaga summit · spawns only after the other 17 sessions · 1 session"
     }
    ]
   },
