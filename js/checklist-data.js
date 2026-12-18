@@ -1,4 +1,3 @@
-/* Leonida Guides GTA 6 checklist data. Routines: append verified items only; never change existing ids (they key saved progress). */
 window.LG_CHECKLIST = {
  "version": 1,
  "updated": "2026-12-18",
@@ -137,6 +136,16 @@ window.LG_CHECKLIST = {
    "id": "polygon-meditation",
    "name": "Polygon — All meditation spot locations in GTA 6",
    "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/"
+  },
+  {
+   "id": "powerpyx-bret-decks",
+   "name": "PowerPyx — GTA 6 All Bret’s Target Decks Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+  },
+  {
+   "id": "gtabase-bret-decks",
+   "name": "GTABase — Bret’s Hunting Decks (GTA 6 Side Mission)",
+   "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
   }
  ],
  "categories": [
@@ -1550,6 +1559,89 @@ window.LG_CHECKLIST = {
      "id": "med-10-ascent-mountain",
      "label": "Ascent Mountain (Jason & Lucia together)",
      "note": "Lummox County · stone circle on Mount Kalaga summit · spawns only after the other 17 sessions · 1 session"
+    }
+   ]
+  },
+  {
+   "id": "brets-target-decks",
+   "group": "Activities",
+   "title": "Bret’s Target Decks: all 15 hunts (15 of 15 for 100%)",
+   "note": "Jason only (solo), unlocked after Chapter 2 Veteran Hunted at Killtelligence Provisions. Good or Pristine carcasses count. Sources: PowerPyx, GTABase.",
+   "items": [
+    {
+     "id": "bret-deck-01",
+     "label": "Deck 1: Adrenal Glands and Venison",
+     "note": "Whitetail Doe & Buck (SM-69; unlocks Wartham W-22, ~$885)"
+    },
+    {
+     "id": "bret-deck-02",
+     "label": "Deck 2: Hog Endocrine Glands",
+     "note": "Wild White Tom, Eastern Spotted Skunk (night), Wild Boar (photo) — ~$2,350"
+    },
+    {
+     "id": "bret-deck-03",
+     "label": "Deck 3: Cane Toad Venom Glands",
+     "note": "Cane Toad, Nutria, Nile Monitor (W-22; Buckskin Swamp / Pelican Valley) — ~$920"
+    },
+    {
+     "id": "bret-deck-04",
+     "label": "Deck 4: Rattlesnake Venom & Armadillo Shell",
+     "note": "Golden Fox, Diamondback Rattlesnake, Armadillo (W-22; unlocks Camo Hunting Outfit) — ~$3,100"
+    },
+    {
+     "id": "bret-deck-05",
+     "label": "Deck 5: Black Fur and Predator Glands",
+     "note": "Northern Black Coyote, Black Fox (Mediator), Leonida Black Panther (SM-69) — ~$7,250"
+    },
+    {
+     "id": "bret-deck-06",
+     "label": "Deck 6: Crocodile Meat & Cottonmouth Glands",
+     "note": "American Crocodile (SM-69 photo), Cottonmouth, Marsh Rabbit (W-22) — ~$1,100"
+    },
+    {
+     "id": "bret-deck-07",
+     "label": "Deck 7: White Fur and Feathers",
+     "note": "Northern Albino Raccoon (night after 19:30), Canada Goose, White River Otter (W-22) — ~$3,755"
+    },
+    {
+     "id": "bret-deck-08",
+     "label": "Deck 8: Boar Meat and Bear Meat",
+     "note": "Gloriana Opossum (night, W-22), Spotted Wild Boar & Black Bear (SM-69 photos) — ~$3,500"
+    },
+    {
+     "id": "bret-deck-09",
+     "label": "Deck 9: Turtle Shells and Iguana Genes",
+     "note": "Gulf Coast Box Turtle, Blue Axanthic Iguana (W-22), Black Bobcat (Mediator; unlocks SMS-01) — ~$5,100"
+    },
+    {
+     "id": "bret-deck-10",
+     "label": "Deck 10: Musk Glands and Gator Skin",
+     "note": "Round-Tailed Muskrat, Mosaic Mottled Duck (W-22), Albino Alligator (SM-69) — ~$5,600"
+    },
+    {
+     "id": "bret-deck-11",
+     "label": "Deck 11: Iguana Glands and Turtle Meat",
+     "note": "Super Red Iguana, Softshell Turtle (W-22), Piebald Whitetail Buck (SM-69) — ~$4,000"
+    },
+    {
+     "id": "bret-deck-12",
+     "label": "Deck 12: Rare Pelts and Rarer Glands",
+     "note": "Silver Coyote (Mediator), Soot-Spotted Cottontail (W-22), Albino Caiman (SM-69) — ~$6,900"
+    },
+    {
+     "id": "bret-deck-13",
+     "label": "Deck 13: Snapmatic Panther",
+     "note": "Unique Panther on Belpoint Island (SM-69 photo; Fair Game trophy) — ~$15,000"
+    },
+    {
+     "id": "bret-deck-14",
+     "label": "Deck 14: Snapmatic Coyote",
+     "note": "Unique Coyote north of Belville (scoped Mediator; deliver carcass) — ~$16,750"
+    },
+    {
+     "id": "bret-deck-15",
+     "label": "Deck 15: Snapmatic White Fox",
+     "note": "Unique White Fox near Emerald Springs (scoped Mediator; unlocks Bret’s Rebel) — ~$18,250"
     }
    ]
   },
