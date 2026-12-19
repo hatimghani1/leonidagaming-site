@@ -156,6 +156,16 @@ window.LG_CHECKLIST = {
    "id": "eg-races",
    "name": "Eurogamer: GTA 6 race track and street race locations",
    "url": "https://www.eurogamer.net/gta-6-race-track-locations-street-racing"
+  },
+  {
+   "id": "eg-garages",
+   "name": "Eurogamer: How many Garages are in GTA 6? (updated 18 Dec 2026)",
+   "url": "https://www.eurogamer.net/how-to-unlock-garages-gta-6"
+  },
+  {
+   "id": "gtabase-props",
+   "name": "GTABase: GTA 6 Properties & Garages full list",
+   "url": "https://www.gtabase.com/gta-6/properties/"
   }
  ],
  "categories": [
@@ -1724,6 +1734,54 @@ window.LG_CHECKLIST = {
      "id": "rc-waning-motocross",
      "label": "Waning Sands – Motocross Stunt Run",
      "note": "North Waning Sands (near Richard Barebone State Park) · Stunt Run · Gold: 3,000 pts"
+    }
+   ],
+   "group": "Activities"
+  },
+  {
+   "id": "purchasable-garages",
+   "title": "Purchasable Garages: all 8 (Little Boxes trophy)",
+   "note": "Buy all 8 through the Vice City Real Estate phone app (unlocked after Chapter 2's Daily Driver). $200,000 standard or $160,000 with BuckMe Gold (-20%). See our Safehouses & Garages guide.",
+   "items": [
+    {
+     "id": "gar-mitchell",
+     "label": "Mitchell Auto Center (Port Gellhorn, Kelly County)",
+     "note": "1 spot · $5,000 ($4,000 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-persistence",
+     "label": "Persistence Road Garage (Belville, Leonard County)",
+     "note": "1 spot · $9,500 ($7,600 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-7th-ave",
+     "label": "7th Avenue Garage (Salton, Vice City)",
+     "note": "1 spot · $15,000 ($12,000 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-store-n-bolt",
+     "label": "Store 'n' Bolt (Ambrosia, Kelly County)",
+     "note": "1 spot · $21,000 ($16,800 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-wyatt",
+     "label": "Wyatt Motors (Allied Crystal, Ambrosia)",
+     "note": "1 spot · $27,000 ($21,600 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-vela-rota",
+     "label": "Vela Rota Drive Garage (Capri, Mariana County)",
+     "note": "1 spot · $30,000 ($24,000 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-bonita",
+     "label": "Bonita Court Garage (Washington Island, Vice Beach)",
+     "note": "1 spot · $42,500 ($34,000 w/ BuckMe Gold)"
+    },
+    {
+     "id": "gar-atlantic",
+     "label": "Atlantic Court Garage (Ocean Beach, Vice Beach)",
+     "note": "1 spot · $50,000 ($40,000 w/ BuckMe Gold)"
     }
    ],
    "group": "Activities"
