@@ -1,6 +1,6 @@
 window.LG_CHECKLIST = {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources": [
   {
    "id": "gr-missions",
@@ -146,6 +146,16 @@ window.LG_CHECKLIST = {
    "id": "gtabase-bret-decks",
    "name": "GTABase — Bret’s Hunting Decks (GTA 6 Side Mission)",
    "url": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
+  },
+  {
+   "id": "ign-race-challenges",
+   "name": "IGN: All GTA 6 Race Challenges and Locations",
+   "url": "https://www.ign.com/wikis/gta-6/Racing_Challenges"
+  },
+  {
+   "id": "eg-races",
+   "name": "Eurogamer: GTA 6 race track and street race locations",
+   "url": "https://www.eurogamer.net/gta-6-race-track-locations-street-racing"
   }
  ],
  "categories": [
@@ -1644,6 +1654,79 @@ window.LG_CHECKLIST = {
      "note": "Unique White Fox near Emerald Springs (scoped Mediator; unlocks Bret’s Rebel) — ~$18,250"
     }
    ]
+  },
+  {
+   "id": "race-challenges",
+   "title": "Race Challenges: all 13 locations (10 gold medals for 100%)",
+   "note": "Track in Progress > Activities > Race Challenges. Gold in 10 of 13 counts for 100% (Gellhorn Raceway Trial 3:15 lap is the easiest skip). Full guide: articles/gta-6-races.html.",
+   "items": [
+    {
+     "id": "rc-ambrosia-trial",
+     "label": "Ambrosia Raceway – Raceway Trial",
+     "note": "Ambrosia (North Kelly County) · Time Trial · Gold: 00:15.000"
+    },
+    {
+     "id": "rc-gellhorn-dragway",
+     "label": "Gellhorn Raceway – Dragway Trial",
+     "note": "Port Gellhorn (South Kelly County) · Time Trial · Gold: 00:11.000"
+    },
+    {
+     "id": "rc-gellhorn-raceway",
+     "label": "Gellhorn Raceway – Raceway Trial",
+     "note": "Port Gellhorn (South Kelly County) · Full-lap Time Trial · Gold: 03:15.000 (popular skip)"
+    },
+    {
+     "id": "rc-hamlet-bmx",
+     "label": "Hamlet – BMX Stunt Run",
+     "note": "North Hamlet (NE of Boone Speedway) · Stunt Run · Gold: 3,000 pts"
+    },
+    {
+     "id": "rc-boone-speedway",
+     "label": "Boone Speedway – Speedway Trial",
+     "note": "SW Hamlet ($400 rental option) · Time Trial · Gold: 00:21.000"
+    },
+    {
+     "id": "rc-kalaga-cycling",
+     "label": "Mount Kalaga – Cycling Trial",
+     "note": "Mount Kalaga summit (Lummox County) · Downhill Time Trial · Gold: 01:05.000"
+    },
+    {
+     "id": "rc-mud-hill-climb",
+     "label": "Thrillbilly Mud Club – Hill Climb Trial",
+     "note": "Frogswater (Kelly County) · Time Trial · Gold: 00:20.000"
+    },
+    {
+     "id": "rc-mud-swamp-run",
+     "label": "Thrillbilly Mud Club – Swamp Run Trial",
+     "note": "Frogswater (Kelly County) · Foot race · Gold: 1st place"
+    },
+    {
+     "id": "rc-mud-drag",
+     "label": "Thrillbilly Mud Club – Drag Trial",
+     "note": "Frogswater (Kelly County) · Time Trial · Gold: 00:08.000"
+    },
+    {
+     "id": "rc-mud-oval",
+     "label": "Thrillbilly Mud Club – Oval Trial",
+     "note": "Frogswater (Kelly County) · Time Trial · Gold: 00:20.000"
+    },
+    {
+     "id": "rc-mud-air-time",
+     "label": "Thrillbilly Mud Club – Air Time Stunt Run",
+     "note": "Frogswater (Kelly County) · 30s Stunt Run · Gold: 1,600 pts"
+    },
+    {
+     "id": "rc-mud-dirt-track",
+     "label": "Thrillbilly Mud Club – Dirt Track Trial",
+     "note": "Frogswater (Kelly County) · Time Trial · Gold: 02:45.000"
+    },
+    {
+     "id": "rc-waning-motocross",
+     "label": "Waning Sands – Motocross Stunt Run",
+     "note": "North Waning Sands (near Richard Barebone State Park) · Stunt Run · Gold: 3,000 pts"
+    }
+   ],
+   "group": "Activities"
   },
   {
    "id": "strangers-freaks",
