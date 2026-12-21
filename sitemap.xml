@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://leonidagaming.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://leonidagaming.com/daily-tips.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://leonidagaming.com/articles/gta-6-relationship-status.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -407,7 +407,7 @@
   </url>
   <url>
     <loc>https://leonidagaming.com/articles/gta-6-endings.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -438,6 +438,11 @@
   </url>
   <url>
     <loc>https://leonidagaming.com/articles/gta-6-random-events.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leonidagaming.com/articles/gta-6-stay-together-or-split-up.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
